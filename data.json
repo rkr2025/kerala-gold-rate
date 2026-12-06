@@ -1,8 +1,8 @@
 {
   "source_url": "https://keralagold.com/daily-gold-prices.htm",
-  "fetched_at": "2026-12-05 13:40:21 UTC",
+  "fetched_at": "2026-12-06 12:20:38 UTC",
   "today": {
-    "date": "5-Dec-26",
+    "date": "6-Dec-26",
     "label": "Today",
     "price": "Rs. 96,800",
     "price_per_gram": "Rs. 12,100",
@@ -56,17 +56,24 @@
       "label": "Morning",
       "price": "Rs. 94,400",
       "price_per_gram": "Rs. 11,800",
-      "note": "Yesterday"
+      "note": ""
     },
     {
       "date": "4-Dec-26",
       "label": "",
       "price": "Rs. 93,240",
       "price_per_gram": "Rs. 11,655",
-      "note": "Yesterday"
+      "note": ""
     },
     {
       "date": "5-Dec-26",
+      "label": "",
+      "price": "Rs. 96,800",
+      "price_per_gram": "Rs. 12,100",
+      "note": "Highest of Month"
+    },
+    {
+      "date": "6-Dec-26",
       "label": "Today",
       "price": "Rs. 96,800",
       "price_per_gram": "Rs. 12,100",
