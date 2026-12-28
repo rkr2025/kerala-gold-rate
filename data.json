@@ -1,11 +1,11 @@
 {
   "source_url": "https://keralagold.com/daily-gold-prices.htm",
-  "fetched_at": "2026-12-24 10:47:12 UTC",
+  "fetched_at": "2026-12-28 13:37:15 UTC",
   "today": {
-    "date": "24-Dec-26",
+    "date": "28-Dec-26",
     "label": "Today",
-    "price": "Rs. 93,120",
-    "price_per_gram": "Rs. 11,640",
+    "price": "Rs. 92,360",
+    "price_per_gram": "Rs. 11,545",
     "note": ""
   },
   "month_rows": [
@@ -203,13 +203,41 @@
       "label": "",
       "price": "Rs. 92,480",
       "price_per_gram": "Rs. 11,560",
-      "note": "Yesterday"
+      "note": ""
     },
     {
       "date": "24-Dec-26",
-      "label": "Today",
+      "label": "",
       "price": "Rs. 93,120",
       "price_per_gram": "Rs. 11,640",
+      "note": ""
+    },
+    {
+      "date": "25-Dec-26",
+      "label": "",
+      "price": "Rs. 93,320",
+      "price_per_gram": "Rs. 11,665",
+      "note": ""
+    },
+    {
+      "date": "26-Dec-26",
+      "label": "",
+      "price": "Rs. 93,320",
+      "price_per_gram": "Rs. 11,665",
+      "note": ""
+    },
+    {
+      "date": "27-Dec-26",
+      "label": "",
+      "price": "Rs. 93,320",
+      "price_per_gram": "Rs. 11,665",
+      "note": "Yesterday"
+    },
+    {
+      "date": "28-Dec-26",
+      "label": "Today",
+      "price": "Rs. 92,360",
+      "price_per_gram": "Rs. 11,545",
       "note": ""
     }
   ]
