@@ -1,12 +1,12 @@
 {
   "source_url": "https://keralagold.com/daily-gold-prices.htm",
-  "fetched_at": "2026-12-30 12:10:46 UTC",
+  "fetched_at": "2026-12-31 12:39:23 UTC",
   "today": {
-    "date": "30-Dec-26",
+    "date": "31-Dec-26",
     "label": "Today",
-    "price": "Rs. 91,880",
-    "price_per_gram": "Rs. 11,485",
-    "note": "Lowest of Month"
+    "price": "Rs. 92,400",
+    "price_per_gram": "Rs. 11,550",
+    "note": ""
   },
   "month_rows": [
     {
@@ -245,14 +245,21 @@
       "label": "",
       "price": "Rs. 93,240",
       "price_per_gram": "Rs. 11,655",
-      "note": "Yesterday"
+      "note": ""
     },
     {
       "date": "30-Dec-26",
-      "label": "Today",
+      "label": "",
       "price": "Rs. 91,880",
       "price_per_gram": "Rs. 11,485",
       "note": "Lowest of Month"
+    },
+    {
+      "date": "31-Dec-26",
+      "label": "Today",
+      "price": "Rs. 92,400",
+      "price_per_gram": "Rs. 11,550",
+      "note": ""
     }
   ]
 }
